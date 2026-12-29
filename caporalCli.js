@@ -146,3 +146,8 @@ cli
   });
 
 cli.run(process.argv.slice(2));
+
+// EF07 : après une erreur de commande, d'argument ou d'option, proposer l'aide.
+cli.on('error', () => {
+  console.error('Tapez "node caporalCli.js aide" pour voir la liste des commandes.');
+});
