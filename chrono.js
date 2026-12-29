@@ -122,6 +122,9 @@ function afficherChronologie(prospects, filtres = {}) {
         console.error(
             `Erreur : le domaine "${filtres.domaine}" est introuvable dans les 12 domaines officiels de RegistreTPE.`
         );
+        console.error('Domaines valides :');
+        DOMAINES.forEach((domaine) => console.error(`  - ${domaine}`));
+        console.error('Tapez "node caporalCli.js aide chrono" pour voir la syntaxe de la commande.');
         return false;
     }
 
