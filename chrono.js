@@ -1,24 +1,6 @@
 // chrono.js - EF06 : chronologie des remarques d'un ou plusieurs prospects
 
-let DOMAINES;
-try {
-    ({ DOMAINES } = require('./Prospect'));
-} catch (_err) {
-    DOMAINES = [
-        'Nettoyage de locaux',
-        'Portiques de sécurité',
-        'Sécurité électronique',
-        'Transport',
-        'Travaux et aménagement',
-        'Véhicules Utilitaires Légers',
-        'Comptabilité et gestion',
-        'Cession et transmission entreprise',
-        'Permanence Téléphonique',
-        'Recouvrement amiable et judiciaire',
-        'Boissons et fontaine à eau',
-        'Imprimante Multifonction & Photocopieur'
-    ];
-}
+const { DOMAINES } = require('./domaines');
 
 function normaliser(valeur) {
     return typeof valeur === 'string' ? valeur.trim().toLowerCase() : '';

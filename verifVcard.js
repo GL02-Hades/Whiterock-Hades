@@ -3,24 +3,8 @@
 const fs = require('fs');
 const path = require('path');
 
-/**
- * Liste officielle des 12 domaines d'activité de RegistreTPE
- * (cahier des charges Hadès, Annexe p. 20).
- */
-const DOMAINES = [
-  'Nettoyage de locaux',
-  'Portiques de sécurité',
-  'Sécurité électronique',
-  'Transport',
-  'Travaux et aménagement',
-  'Véhicules Utilitaires Légers',
-  'Comptabilité et gestion',
-  'Cession et transmission entreprise',
-  'Permanence Téléphonique',
-  'Recouvrement amiable et judiciaire',
-  'Boissons et fontaine à eau',
-  'Imprimante Multifonction & Photocopieur'
-];
+// Liste officielle des 12 domaines d'activité (source unique : domaines.js).
+const { DOMAINES } = require('./domaines');
 
 // Types de téléphone autorisés par la RFC 6350 et le cahier des charges Hadès (p. 14-15)
 const TYPES_TEL_VALIDES = ['text', 'voice', 'fax', 'cell', 'video', 'pager', 'textphone'];
